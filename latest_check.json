@@ -1,59 +1,59 @@
 {
-  "checked_at": "2026-12-25T16:00:35+00:00",
+  "checked_at": "2026-12-25T17:00:37+00:00",
   "parks": {
     "Jardines del Buen Retiro": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     },
     "Parque Juan Pablo II": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     },
     "Parque Quinta de los Molinos": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     },
     "Parque Quinta de Torre Arias": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     },
     "Parque Juan Carlos I": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     },
     "Jardín del Capricho de la Alameda de Osuna": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     },
     "Rosaleda del Parque del Oeste": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     },
     "Parque Quinta Fuente del Berro": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     },
     "Parque Lineal del Manzanares": {
       "status": 1,
       "fecha": "25/12/2026",
       "horario": null,
-      "observaciones": "¡¡Feliz Navidad!!"
+      "observaciones": null
     }
   }
 }

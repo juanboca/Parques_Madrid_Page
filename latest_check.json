@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-28T16:00:37+00:00",
+  "checked_at": "2026-12-28T17:00:35+00:00",
   "parks": {
     "Jardines del Buen Retiro": {
-      "status": 1,
+      "status": 4,
       "fecha": "28/12/2026",
-      "horario": null,
+      "horario": "De 18:00 a 24:00",
       "observaciones": null
     },
     "Parque Juan Pablo II": {
@@ -14,15 +14,15 @@
       "observaciones": null
     },
     "Parque Quinta de los Molinos": {
-      "status": 1,
+      "status": 4,
       "fecha": "28/12/2026",
-      "horario": null,
+      "horario": "De 18:00 a 24:00",
       "observaciones": null
     },
     "Parque Quinta de Torre Arias": {
-      "status": 1,
+      "status": 4,
       "fecha": "28/12/2026",
-      "horario": null,
+      "horario": "De 18:00 a 24:00",
       "observaciones": null
     },
     "Parque Juan Carlos I": {
@@ -32,21 +32,21 @@
       "observaciones": null
     },
     "Jardín del Capricho de la Alameda de Osuna": {
-      "status": 1,
+      "status": 4,
       "fecha": "28/12/2026",
-      "horario": null,
+      "horario": "De 18:00 a 24:00",
       "observaciones": null
     },
     "Rosaleda del Parque del Oeste": {
-      "status": 1,
+      "status": 4,
       "fecha": "28/12/2026",
-      "horario": null,
+      "horario": "De 18:00 a 24:00",
       "observaciones": null
     },
     "Parque Quinta Fuente del Berro": {
-      "status": 1,
+      "status": 4,
       "fecha": "28/12/2026",
-      "horario": null,
+      "horario": "De 18:00 a 24:00",
       "observaciones": null
     },
     "Parque Lineal del Manzanares": {

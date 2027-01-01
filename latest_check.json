@@ -1,57 +1,57 @@
 {
-  "checked_at": "2027-01-01T06:00:32+00:00",
+  "checked_at": "2027-01-01T07:00:28+00:00",
   "parks": {
     "Jardines del Buen Retiro": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     },
     "Parque Juan Pablo II": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     },
     "Parque Quinta de los Molinos": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     },
     "Parque Quinta de Torre Arias": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     },
     "Parque Juan Carlos I": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     },
     "Jardín del Capricho de la Alameda de Osuna": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     },
     "Rosaleda del Parque del Oeste": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     },
     "Parque Quinta Fuente del Berro": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     },
     "Parque Lineal del Manzanares": {
       "status": 1,
-      "fecha": "31/12/2026",
+      "fecha": "01/01/2027",
       "horario": null,
       "observaciones": null
     }
